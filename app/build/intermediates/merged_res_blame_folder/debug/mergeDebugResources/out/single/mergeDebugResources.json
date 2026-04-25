@@ -1,0 +1,78 @@
+[
+    {
+        "merged": "com.uday.webwrapper.app-debug-21:/mipmap-xhdpi_evacumate_round.webp.flat",
+        "source": "com.uday.webwrapper.app-main-23:/mipmap-xhdpi/evacumate_round.webp"
+    },
+    {
+        "merged": "com.uday.webwrapper.app-debug-21:/mipmap-anydpi-v26_evacumate.xml.flat",
+        "source": "com.uday.webwrapper.app-main-23:/mipmap-anydpi-v26/evacumate.xml"
+    },
+    {
+        "merged": "com.uday.webwrapper.app-debug-21:/mipmap-xxhdpi_evacumate.webp.flat",
+        "source": "com.uday.webwrapper.app-main-23:/mipmap-xxhdpi/evacumate.webp"
+    },
+    {
+        "merged": "com.uday.webwrapper.app-debug-21:/mipmap-xxxhdpi_evacumate_round.webp.flat",
+        "source": "com.uday.webwrapper.app-main-23:/mipmap-xxxhdpi/evacumate_round.webp"
+    },
+    {
+        "merged": "com.uday.webwrapper.app-debug-21:/mipmap-xxxhdpi_evacumate.webp.flat",
+        "source": "com.uday.webwrapper.app-main-23:/mipmap-xxxhdpi/evacumate.webp"
+    },
+    {
+        "merged": "com.uday.webwrapper.app-debug-21:/mipmap-xxhdpi_evacumate_foreground.webp.flat",
+        "source": "com.uday.webwrapper.app-main-23:/mipmap-xxhdpi/evacumate_foreground.webp"
+    },
+    {
+        "merged": "com.uday.webwrapper.app-debug-21:/mipmap-hdpi_evacumate.webp.flat",
+        "source": "com.uday.webwrapper.app-main-23:/mipmap-hdpi/evacumate.webp"
+    },
+    {
+        "merged": "C:\\Users\\91789\\.gradle\\daemon\\8.11.1\\com.uday.webwrapper.app-debug-21:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\91789\\.gradle\\daemon\\8.11.1\\com.uday.webwrapper.app-main-23:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.uday.webwrapper.app-debug-21:/mipmap-hdpi_evacumate_round.webp.flat",
+        "source": "com.uday.webwrapper.app-main-23:/mipmap-hdpi/evacumate_round.webp"
+    },
+    {
+        "merged": "com.uday.webwrapper.app-debug-21:/drawable_evacumate_background.xml.flat",
+        "source": "com.uday.webwrapper.app-main-23:/drawable/evacumate_background.xml"
+    },
+    {
+        "merged": "com.uday.webwrapper.app-debug-21:/mipmap-xxhdpi_evacumate_round.webp.flat",
+        "source": "com.uday.webwrapper.app-main-23:/mipmap-xxhdpi/evacumate_round.webp"
+    },
+    {
+        "merged": "com.uday.webwrapper.app-debug-21:/mipmap-anydpi-v26_evacumate_round.xml.flat",
+        "source": "com.uday.webwrapper.app-main-23:/mipmap-anydpi-v26/evacumate_round.xml"
+    },
+    {
+        "merged": "com.uday.webwrapper.app-debug-21:/mipmap-mdpi_evacumate.webp.flat",
+        "source": "com.uday.webwrapper.app-main-23:/mipmap-mdpi/evacumate.webp"
+    },
+    {
+        "merged": "com.uday.webwrapper.app-debug-21:/mipmap-hdpi_evacumate_foreground.webp.flat",
+        "source": "com.uday.webwrapper.app-main-23:/mipmap-hdpi/evacumate_foreground.webp"
+    },
+    {
+        "merged": "com.uday.webwrapper.app-debug-21:/mipmap-mdpi_evacumate_foreground.webp.flat",
+        "source": "com.uday.webwrapper.app-main-23:/mipmap-mdpi/evacumate_foreground.webp"
+    },
+    {
+        "merged": "com.uday.webwrapper.app-debug-21:/mipmap-xhdpi_evacumate_foreground.webp.flat",
+        "source": "com.uday.webwrapper.app-main-23:/mipmap-xhdpi/evacumate_foreground.webp"
+    },
+    {
+        "merged": "com.uday.webwrapper.app-debug-21:/mipmap-xxxhdpi_evacumate_foreground.webp.flat",
+        "source": "com.uday.webwrapper.app-main-23:/mipmap-xxxhdpi/evacumate_foreground.webp"
+    },
+    {
+        "merged": "com.uday.webwrapper.app-debug-21:/mipmap-mdpi_evacumate_round.webp.flat",
+        "source": "com.uday.webwrapper.app-main-23:/mipmap-mdpi/evacumate_round.webp"
+    },
+    {
+        "merged": "com.uday.webwrapper.app-debug-21:/mipmap-xhdpi_evacumate.webp.flat",
+        "source": "com.uday.webwrapper.app-main-23:/mipmap-xhdpi/evacumate.webp"
+    }
+]

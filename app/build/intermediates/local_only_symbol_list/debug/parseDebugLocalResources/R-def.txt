@@ -1,0 +1,10 @@
+R_DEF: Internal format may change without notice
+local
+drawable evacumate_background
+id webview
+layout activity_main
+mipmap evacumate
+mipmap evacumate_foreground
+mipmap evacumate_round
+string app_name
+style AppTheme

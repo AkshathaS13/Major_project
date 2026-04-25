@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EvacuMate - Disaster Evacuation App</title>
+    <script src='https://api.mapbox.com/mapbox-gl-js/v1.12.0/mapbox-gl.js'></script>
+    <link href='https://api.mapbox.com/mapbox-gl-js/v1.12.0/mapbox-gl.css' rel='stylesheet' />
+    <script src="https://api.mapbox.com/mapbox-gl-js/plugins/mapbox-gl-directions/v4.1.0/mapbox-gl-directions.js"></script>
+    <link rel="stylesheet" href="https://api.mapbox.com/mapbox-gl-js/plugins/mapbox-gl-directions/v4.1.0/mapbox-gl-directions.css" type="text/css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="location-dialog" id="location-dialog">
+        <div class="dialog-content">
+            <h3>Location Access Required</h3>
+            <p> needs access to your location to show nearby shelters and provide navigation during emergencies. Your location data is never stored or shared.</p>
+            <div class="dialog-buttons">
+                <button class="dialog-btn primary" id="allow-location">Allow Location Access</button>
+                <button class="dialog-btn secondary" id="deny-location">Continue Without Location</button>
+            </div>
+        </div>
+    </div>
+
+    
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fas fa-shield-alt"></i>
+            <span>EvacuMate</span>
+        </div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#shelters">Shelters</a>
+            <a href="#alerts">Alerts</a>
+            <a href="#resources">Resources</a>
+            <a href="#about">About</a>
+        </div>
+        <button class="mobile-menu-btn" id="mobile-menu-btn">
+            <i class="fas fa-bars"></i>
+        </button>
+        <div class="mobile-menu" id="mobile-menu">
+            <a href="#home">Home</a>
+            <a href="#shelters">Shelters</a>
+            <a href="#alerts">Alerts</a>
+            <a href="#resources">Resources</a>
+            <a href="#about">About</a>
+        </div>
+    </nav>
+
+    
+    <section class="landing" id="landing">
+        <div class="landing-content">
+            <h1>EvacuMate <br>Disaster Evacuation System</h1>
+            <p>Navigate to safety during emergencies with real-time alerts and routing to the nearest shelters</p>
+            <button class="cta-button" id="get-started">Get Started</button>
+        </div>
+    </section>
+
+    
+    <div class="app-container" id="app-container">
+        <div class="app-header">
+            <h2>Disaster Evacuation Map</h2>
+            <p>Find the nearest safe shelter and navigate safely</p>
+        </div>
+        <div class="app-content">
+            <div class="map-container">
+                <div id="map"></div>
+            </div>
+            <div class="sidebar" id="sidebar">
+                <div class="sidebar-handle" id="sidebar-handle"></div>
+                <div class="alert-banner" id="alert-banner">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <div>
+                        <h4>Disaster Alert</h4>
+                        <p>Earthquake detected in your area. Evacuate to nearest shelter.</p>
+                    </div>
+                </div>
+                
+                <div class="location-status" id="location-status">
+                    <i class="fas fa-check-circle"></i>
+                    <span id="location-text">Location detected successfully</span>
+                </div>
+                
+                <div class="section-title">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Nearest Shelters</h3>
+                </div>
+                <div class="shelter-list" id="shelter-list">
+                    
+                </div>
+                
+                <div class="section-title">
+                    <i class="fas fa-route"></i>
+                    <h3>Route Information</h3>
+                </div>
+                <div class="route-info" id="route-info">
+                    <p>Select a shelter to view route information</p>
+                </div>
+                
+                <div class="action-buttons">
+                    <button class="btn btn-primary" id="navigate-btn">
+                        <i class="fas fa-directions"></i> Start Navigation
+                    </button>
+                    <button class="btn btn-outline" id="share-location">
+                        <i class="fas fa-share-alt"></i> Share Location
+                    </button>
+                    <button class="btn btn-outline" id="refresh-location">
+                        <i class="fas fa-sync-alt"></i> Refresh Location
+                    </button>
+                </div>
+                
+                <div class="status-indicator">
+                    <!-- <i class="fas fa-circle online" id="status-icon"></i> -->
+                    <!-- <span id="status-text">Online Mode - Real-time data</span> -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js">
+    </script>
+</body>
+</html>
